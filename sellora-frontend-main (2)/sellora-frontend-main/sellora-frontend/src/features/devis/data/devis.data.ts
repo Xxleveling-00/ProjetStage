@@ -1,0 +1,65 @@
+import type { Devis } from "../types/devis.types";
+
+export const devisData: Devis[] = [
+  {
+    id: 1001,
+    reference: "DEV-001",
+    clientId: 1,
+    client: "Ahmed Benali",
+    userId: 1,
+    dateDevis: "2025-07-10",
+    total: 12000,
+    products: 2,
+    status: "PENDING",
+    date: "2025-07-10",
+    items: [
+      { id: 1, devisId: 1001, produitId: 1, produitName: "iPhone 15 Pro", quantite: 1, prixUnitaire: 8999, sousTotal: 8999 },
+      { id: 2, devisId: 1001, produitId: 2, produitName: "AirPods Pro", quantite: 1, prixUnitaire: 3001, sousTotal: 3001 },
+    ],
+  },
+  {
+    id: 1002,
+    reference: "DEV-002",
+    clientId: 2,
+    client: "Sami Tech",
+    userId: 1,
+    dateDevis: "2025-07-11",
+    total: 8500,
+    products: 1,
+    status: "APPROVED",
+    date: "2025-07-11",
+    items: [
+      { id: 3, devisId: 1002, produitId: 3, produitName: "Samsung S24 Ultra", quantite: 1, prixUnitaire: 8500, sousTotal: 8500 },
+    ],
+  },
+  {
+    id: 1003,
+    reference: "DEV-003",
+    clientId: 3,
+    client: "Yassine Store",
+    userId: 1,
+    dateDevis: "2025-07-12",
+    total: 4300,
+    products: 1,
+    status: "REJECTED",
+    date: "2025-07-12",
+    items: [
+      { id: 4, devisId: 1003, produitId: 2, produitName: "AirPods Pro", quantite: 1, prixUnitaire: 4300, sousTotal: 4300 },
+    ],
+  },
+  {
+    id: 1004,
+    reference: "DEV-004",
+    clientId: 4,
+    client: "Karim Distribution",
+    userId: 1,
+    dateDevis: "2025-07-14",
+    total: 29998,
+    products: 2,
+    status: "APPROVED",
+    date: "2025-07-14",
+    items: [
+      { id: 5, devisId: 1004, produitId: 1, produitName: "iPhone 15 Pro", quantite: 2, prixUnitaire: 14999, sousTotal: 29998 },
+    ],
+  },
+];

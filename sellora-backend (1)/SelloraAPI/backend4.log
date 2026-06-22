@@ -1,0 +1,96 @@
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (67ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "MigrationId", "ProductVersion"
+      FROM "__EFMigrationsHistory"
+      ORDER BY "MigrationId";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "MigrationId", "ProductVersion"
+      FROM "__EFMigrationsHistory"
+      ORDER BY "MigrationId";
+info: Microsoft.EntityFrameworkCore.Migrations[20405]
+      No migrations were applied. The database is already up to date.
+[SEEDER] Checking if users exist...
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."Avatar", u."CreatedAt", u."Email", u."LastLogin", u."MotDePasse", u."Nom", u."Permissions", u."Prenom", u."Role", u."Statut", u."Telephone"
+      FROM "Users" AS u
+[SEEDER] Found 2 existing users:
+[SEEDER] User: admin@stocksaas.ma / ADMIN / Hash: 240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9
+[SEEDER] User: test@sellora.com / ADMIN / Hash: 240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9
+[SEEDER] User admin@sellora.com not found, will create
+[SEEDER] User manager@sellora.com not found, will create
+[SEEDER] User caissier@sellora.com not found, will create
+[SEEDER] Adding 3 new users:
+[SEEDER] Adding: admin@sellora.com
+[SEEDER] Adding: manager@sellora.com
+[SEEDER] Adding: caissier@sellora.com
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?', @p9='?', @p10='?', @p11='?', @p12='?' (DbType = DateTime), @p13='?', @p14='?' (DbType = DateTime), @p15='?', @p16='?', @p17='?', @p18='?', @p19='?', @p20='?', @p21='?', @p22='?', @p23='?' (DbType = DateTime), @p24='?', @p25='?' (DbType = DateTime), @p26='?', @p27='?', @p28='?', @p29='?', @p30='?', @p31='?', @p32='?'], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Users" ("Avatar", "CreatedAt", "Email", "LastLogin", "MotDePasse", "Nom", "Permissions", "Prenom", "Role", "Statut", "Telephone")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10)
+      RETURNING "Id";
+      INSERT INTO "Users" ("Avatar", "CreatedAt", "Email", "LastLogin", "MotDePasse", "Nom", "Permissions", "Prenom", "Role", "Statut", "Telephone")
+      VALUES (@p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21)
+      RETURNING "Id";
+      INSERT INTO "Users" ("Avatar", "CreatedAt", "Email", "LastLogin", "MotDePasse", "Nom", "Permissions", "Prenom", "Role", "Statut", "Telephone")
+      VALUES (@p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29, @p30, @p31, @p32)
+      RETURNING "Id";
+[SEEDER] User changes saved successfully
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT u."Id", u."Avatar", u."CreatedAt", u."Email", u."LastLogin", u."MotDePasse", u."Nom", u."Permissions", u."Prenom", u."Role", u."Statut", u."Telephone"
+      FROM "Users" AS u
+[SEEDER] Final user count: 5
+[SEEDER] Final user: admin@stocksaas.ma / ADMIN
+[SEEDER] Final user: test@sellora.com / ADMIN
+[SEEDER] Final user: admin@sellora.com / ADMIN
+[SEEDER] Final user: manager@sellora.com / MANAGER
+[SEEDER] Final user: caissier@sellora.com / CAISSIER
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Categories" AS c)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Suppliers" AS s)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "Clients" AS c)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5000
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\Xxleveling\Desktop\ProjetStage\sellora-backend (1)\SelloraAPI

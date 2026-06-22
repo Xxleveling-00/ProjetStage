@@ -1,0 +1,43 @@
+import type { Actor } from "../types/roles.types";
+
+export const actorsData: Actor[] = [
+  {
+    id: 1,
+    firstName: "Ahmed",
+    lastName: "Alaoui",
+    phone: "+212 612 345 678",
+    email: "ahmed@sellora.com",
+    password: "123456",
+    role: "MANAGER",
+    status: "ACTIVE",
+    createdAt: "2025-01-10",
+    avatar: "https://i.pravatar.cc/150?img=11",
+    permissions: ["dashboard", "products", "categories", "clients", "suppliers", "stock", "reports"],
+  },
+  {
+    id: 2,
+    firstName: "Sara",
+    lastName: "Karim",
+    phone: "+212 677 777 777",
+    email: "sara@sellora.com",
+    password: "123456",
+    role: "CAISSIER",
+    status: "ACTIVE",
+    createdAt: "2025-02-05",
+    avatar: "https://i.pravatar.cc/150?img=32",
+    permissions: ["dashboard", "ventes", "stock"],
+  },
+  {
+    id: 3,
+    firstName: "Youssef",
+    lastName: "Tazi",
+    phone: "+212 655 444 333",
+    email: "youssef@sellora.com",
+    password: "123456",
+    role: "STOCK_MANAGER",
+    status: "INACTIVE",
+    createdAt: "2025-03-01",
+    avatar: "https://i.pravatar.cc/150?img=7",
+    permissions: ["dashboard", "stock", "products", "achats"],
+  },
+];
